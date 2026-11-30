@@ -1,0 +1,196 @@
+--------------------
+Robot: (11 bodies)
+
+ Idx                Body Name                 Joint Name                 Joint Type                Parent Name(Idx)   Children Name(s)
+ ---                ---------                 ----------                 ----------                ----------------   ----------------
+   1              panda_link1               panda_joint1                   revolute                  panda_link0(0)   panda_link2(2)  
+   2              panda_link2               panda_joint2                   revolute                  panda_link1(1)   panda_link3(3)  
+   3              panda_link3               panda_joint3                   revolute                  panda_link2(2)   panda_link4(4)  
+   4              panda_link4               panda_joint4                   revolute                  panda_link3(3)   panda_link5(5)  
+   5              panda_link5               panda_joint5                   revolute                  panda_link4(4)   panda_link6(6)  
+   6              panda_link6               panda_joint6                   revolute                  panda_link5(5)   panda_link7(7)  
+   7              panda_link7               panda_joint7                   revolute                  panda_link6(6)   panda_link8(8)  
+   8              panda_link8               panda_joint8                      fixed                  panda_link7(7)   panda_hand(9)  
+   9               panda_hand           panda_hand_joint                      fixed                  panda_link8(8)   panda_leftfinger(10)  panda_rightfinger(11)  
+  10         panda_leftfinger        panda_finger_joint1                  prismatic                   panda_hand(9)   
+  11        panda_rightfinger        panda_finger_joint2                  prismatic                   panda_hand(9)   
+--------------------
+
+pandaBodyNames =
+
+  1×11 <a href="matlab:helpPopup('cell')" style="font-weight:bold">cell</a> array
+
+  Columns 1 through 7
+
+    {'panda_link1'}    {'panda_link2'}    {'panda_link3'}    {'panda_link4'}    {'panda_link5'}    {'panda_link6'}    {'panda_link7'}
+
+  Columns 8 through 11
+
+    {'panda_link8'}    {'panda_hand'}    {'panda_leftfinger'}    {'panda_rightfinger'}
+
+
+nJoints =
+
+     9
+
+
+pandaLimits =
+
+  9×3 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+            <strong>Joint</strong>             <strong>Lower</strong>      <strong>Upper</strong> 
+    <strong>_____________________</strong>    <strong>_______</strong>    <strong>_______</strong>
+
+    "panda_joint1"           -2.8973     2.8973
+    "panda_joint2"           -1.7628     1.7628
+    "panda_joint3"           -2.8973     2.8973
+    "panda_joint4"           -3.0718    -0.0698
+    "panda_joint5"           -2.8973     2.8973
+    "panda_joint6"           -0.0175     3.7525
+    "panda_joint7"           -2.8973     2.8973
+    "panda_finger_joint1"          0       0.04
+    "panda_finger_joint2"          0       0.04
+
+
+ignoredPairsAtReady =
+
+  2×2 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+        <strong>Body1</strong>               <strong>Body2</strong>       
+    <strong>_____________</strong>    <strong>___________________</strong>
+
+    "panda_link7"    "panda_hand"       
+    "panda_hand"     "panda_rightfinger"
+
+
+collisionAtReady =
+
+  <a href="matlab:helpPopup('logical')" style="font-weight:bold">logical</a>
+
+   0
+
+
+samplingResult =
+
+  1×3 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+    <strong>attempt</strong>    <strong>outsideBox</strong>    <strong>inCollision</strong>
+    <strong>_______</strong>    <strong>__________</strong>    <strong>___________</strong>
+
+      18           17             0     
+
+
+T_home =
+
+            1   0.00039816   4.6241e-17      0.30702
+   0.00039816           -1  -6.9276e-12  -5.2213e-12
+  -2.7121e-15   6.9276e-12           -1      0.59027
+            0            0            0            1
+
+
+T_start =
+
+     -0.45752     -0.49855      0.73629      0.48102
+      -0.5096     -0.53156     -0.67658    -0.090541
+      0.72869     -0.68476     -0.01086      0.49629
+            0            0            0            1
+
+
+cameraAxis_home =
+
+   4.6241e-17  -6.9276e-12           -1
+
+
+cameraAxis_start =
+
+      0.73629     -0.67658     -0.01086
+
+
+fkTable =
+
+  2×5 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+       <strong>Config</strong>                                         <strong>q_deg</strong>                                                   <strong>Position_m</strong>                            <strong>YawPitchRoll_deg</strong>                             <strong>CameraAxis</strong>               
+    <strong>____________</strong>    <strong>_________________________________________________________________________</strong>    <strong>_____________________________________</strong>    <strong>____________________________________</strong>    <strong>________________________________________</strong>
+
+    "Home"                0    -44.977          0    -134.99          0     90.012     44.977    0.30702    -5.2213e-12        0.59027    0.022813    1.5539e-13           180    4.6241e-17    -6.9276e-12             -1
+    "Task start"    -98.508    -50.031     80.952    -142.39     27.012     208.53     115.15    0.48102      -0.090541        0.49629     -131.92       -46.776       -90.909       0.73629       -0.67658       -0.01086
+
+
+tcpHome =
+
+      0.30702  -5.9376e-12      0.48687
+
+Joint margins at the task start (deg to lower / upper limit):
+                    <strong>ToLower</strong>    <strong>ToUpper</strong>
+                    <strong>_______</strong>    <strong>_______</strong>
+
+    <strong>panda_joint1</strong>    67.495     264.51 
+    <strong>panda_joint2</strong>     50.97     151.03 
+    <strong>panda_joint3</strong>    246.95     85.051 
+    <strong>panda_joint4</strong>    33.614     138.39 
+    <strong>panda_joint5</strong>    193.01     138.99 
+    <strong>panda_joint6</strong>    209.53     6.4758 
+    <strong>panda_joint7</strong>    281.15     50.854 
+
+
+exampleCase =
+
+  1×9 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+    <strong>Tries</strong>                <strong>p_star</strong>                             <strong>object</strong>                 <strong>Travel_m</strong>    <strong>PointChange_deg</strong>    <strong>PosErrStart_m</strong>    <strong>PointErrStart_deg</strong>    <strong>PosErrGoal_m</strong>    <strong>PointErrGoal_deg</strong>
+    <strong>_____</strong>    <strong>_______________________________</strong>    <strong>_______________________________</strong>    <strong>________</strong>    <strong>_______________</strong>    <strong>_____________</strong>    <strong>_________________</strong>    <strong>____________</strong>    <strong>________________</strong>
+
+      9      0.48405    -0.02911     0.37283    0.72625    -0.19901     0.32312    0.13794         11.646            0.13794             36.73               0             1.7075e-06   
+
+Observation size: 17 x 1
+  Columns 1 through 11
+
+      -1.7193      -0.8732       1.4129      -2.4851      0.47144       3.6395       2.0097    0.0030275     0.061432     -0.12347      0.73629
+
+  Columns 12 through 17
+
+     -0.67658     -0.01086      0.76826     -0.33981      -0.5425      0.64106
+
+
+caseCheck =
+
+  20×6 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+    <strong>StartTries</strong>    <strong>GoalTries</strong>    <strong>Travel_m</strong>    <strong>PointChange_deg</strong>    <strong>PosErrStart_m</strong>    <strong>PointErrStart_deg</strong>
+    <strong>__________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>_______________</strong>    <strong>_____________</strong>    <strong>_________________</strong>
+
+        21            3          0.104         11.349              0.104            20.452      
+         2           25        0.14284         13.771            0.14284            13.077      
+        32            4        0.15226         14.678            0.15226            14.716      
+         5           11        0.11048         14.165            0.11048            30.809      
+         4            6        0.13254         11.724            0.13254            31.095      
+         8           10        0.16311         6.7539            0.16311            38.097      
+         8            1        0.14386         5.8501            0.14386            23.616      
+        18           39        0.11708         17.109            0.11708            24.014      
+         7            5        0.10541         10.239            0.10541            27.448      
+         4            1         0.1458         9.7138             0.1458            6.9819      
+        18           17        0.16786          19.05            0.16786            41.209      
+        12            3        0.12133         17.237            0.12133            4.2658      
+        11           17        0.12367         6.8267            0.12367            16.507      
+         6            6        0.10978         5.4745            0.10978            23.349      
+        32           10        0.17384         19.816            0.17384            43.462      
+         6            3        0.16693         9.1993            0.16693            14.057      
+         5            4        0.10904         11.475            0.10904            18.416      
+        18            2        0.10926         16.088            0.10926            36.035      
+         1            4        0.12049         15.099            0.12049            20.519      
+        44            8        0.15178         14.983            0.15178             28.82      
+
+20 cases: travel 0.104-0.174 m (mean 0.134), pointing change 5.5-19.8 deg (mean 12.5), all valid
+
+seqTable =
+
+  3×6 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+               <strong>Sequence</strong>                <strong>Outcome</strong>     <strong>Steps</strong>    <strong>MaxAbsDq_rad</strong>    <strong>Return_old</strong>    <strong>Return_new</strong>
+    <strong>______________________________</strong>    <strong>_________</strong>    <strong>_____</strong>    <strong>____________</strong>    <strong>__________</strong>    <strong>__________</strong>
+
+    "Move to goal (clipped)"          "success"      17         0.01          2.5835         11.44  
+    "Stand still"                     "timeout"     400            0         -47.035            -4  
+    "Drive joint 6 into its limit"    "failure"      12         0.01         -3.5465       -10.267  
+

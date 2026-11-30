@@ -1,0 +1,131 @@
+
+env = 
+
+  <a href="matlab:helpPopup('rl.env.rlFunctionEnv')" style="font-weight:bold">rlFunctionEnv</a> with properties:
+
+     StepFcn: @(a,ls)envStep(a,ls,ctx)
+    ResetFcn: @()envReset(ctx)
+        Info: [1×1 struct]
+
+validateEnvironment: passed
+
+resets =
+
+  20×11 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+    <strong>Reset</strong>    <strong>StartInLimits</strong>    <strong>StartNoColl</strong>    <strong>StartTCPinBox</strong>    <strong>GoalInLimits</strong>    <strong>GoalNoColl</strong>    <strong>GoalTCPinBox</strong>    <strong>Travel_m</strong>    <strong>CameraTurn_deg</strong>    <strong>PosErrAtGoal_m</strong>    <strong>PointErr0_deg</strong>
+    <strong>_____</strong>    <strong>_____________</strong>    <strong>___________</strong>    <strong>_____________</strong>    <strong>____________</strong>    <strong>__________</strong>    <strong>____________</strong>    <strong>________</strong>    <strong>______________</strong>    <strong>______________</strong>    <strong>_____________</strong>
+
+      1            1               1               1               1              1              1          0.17474         18.036              0              43.727    
+      2            1               1               1               1              1              1          0.17204         14.131              0              33.984    
+      3            1               1               1               1              1              1          0.16597         18.187              0              43.163    
+      4            1               1               1               1              1              1          0.15872         19.878              0              37.518    
+      5            1               1               1               1              1              1          0.12702         18.515              0               39.69    
+      6            1               1               1               1              1              1           0.1281         12.099              0               17.95    
+      7            1               1               1               1              1              1          0.19244         19.264              0              31.071    
+      8            1               1               1               1              1              1          0.23881         16.957              0               56.79    
+      9            1               1               1               1              1              1          0.11576         8.8952              0              20.607    
+     10            1               1               1               1              1              1          0.20503         5.9064              0              46.518    
+     11            1               1               1               1              1              1           0.1024          19.67              0              16.111    
+     12            1               1               1               1              1              1          0.10788         12.911              0              28.972    
+     13            1               1               1               1              1              1          0.16283         19.065              0              10.738    
+     14            1               1               1               1              1              1          0.13434         6.3741              0              15.423    
+     15            1               1               1               1              1              1          0.15585         17.659              0              9.6099    
+     16            1               1               1               1              1              1          0.15047         15.179              0              39.084    
+     17            1               1               1               1              1              1          0.20261         18.037              0              59.796    
+     18            1               1               1               1              1              1          0.23557         18.869              0              58.659    
+     19            1               1               1               1              1              1           0.1509         17.492              0              21.872    
+     20            1               1               1               1              1              1           0.1289         17.597              0              39.341    
+
+	<a href="matlab:matlab.internal.math.edMsgPublish('resets')">Get insights using Copilot</a>
+
+
+allResetsValid =
+
+  <a href="matlab:helpPopup('logical')" style="font-weight:bold">logical</a>
+
+   1
+
+
+clipping =
+
+  7×3 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+    <strong>a_requested</strong>    <strong>dq_requested</strong>    <strong>dq_applied</strong>
+    <strong>___________</strong>    <strong>____________</strong>    <strong>__________</strong>
+
+          3             0.03           0.01  
+         -3            -0.03          -0.01  
+        0.5            0.005          0.005  
+          0                0              0  
+       -0.2           -0.002         -0.002  
+          2             0.02           0.01  
+        -10             -0.1          -0.01  
+
+	<a href="matlab:matlab.internal.math.edMsgPublish('clipping')">Get insights using Copilot</a>
+
+
+maxAbsDq =
+
+    0.0100
+
+
+sequences =
+
+  4×5 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+             <strong>Sequence</strong>                      <strong>Outcome</strong>            <strong>Steps</strong>    <strong>Return</strong>     <strong>LastReward</strong>
+    <strong>___________________________</strong>    <strong>_______________________</strong>    <strong>_____</strong>    <strong>_______</strong>    <strong>__________</strong>
+
+    "S1 move to goal"              "success"                    14      11.866      10.084  
+    "S2 stand still"               "timeout"                   400          -4       -0.01  
+    "S3 joint 5 into its limit"    "failure (joint limit)"      58     -11.238     -10.031  
+    "S4 into self-collision"       "failure (collision)"        45     -16.308     -10.093  
+
+	<a href="matlab:matlab.internal.math.edMsgPublish('sequences')">Get insights using Copilot</a>
+
+S3 output: joint 5 = -2.9018 rad, limits [-2.8973, 2.8973] -> IsDone = 1, r = -10.03
+S4 output: self-collision panda_link1 - panda_link5 -> IsDone = 1, r = -10.09
+Baseline seeds: 30 cases rng(2) (evalSeed), random actions rng(102)
+case  1: timeout                400 steps, return   -4.43
+case  2: timeout                400 steps, return   -5.15
+case  3: timeout                400 steps, return   -5.30
+case  4: failure (collision)     45 steps, return  -10.80
+case  5: timeout                400 steps, return   -5.60
+case  6: timeout                400 steps, return   -4.17
+case  7: timeout                400 steps, return   -5.32
+case  8: failure (joint limit)   56 steps, return  -11.18
+case  9: timeout                400 steps, return   -4.43
+case 10: failure (joint limit)   10 steps, return  -10.14
+case 11: timeout                400 steps, return   -4.69
+case 12: timeout                400 steps, return   -5.76
+case 13: failure (joint limit)  158 steps, return  -12.28
+case 14: timeout                400 steps, return   -4.41
+case 15: failure (collision)    214 steps, return  -12.31
+case 16: timeout                400 steps, return   -5.07
+case 17: timeout                400 steps, return   -4.14
+case 18: timeout                400 steps, return   -5.55
+case 19: timeout                400 steps, return   -5.23
+case 20: failure (joint limit)  182 steps, return  -11.42
+case 21: timeout                400 steps, return   -5.81
+case 22: timeout                400 steps, return   -5.69
+case 23: timeout                400 steps, return   -4.33
+case 24: failure (collision)     25 steps, return  -10.39
+case 25: failure (collision)     89 steps, return  -11.29
+case 26: failure (collision)    309 steps, return  -15.37
+case 27: timeout                400 steps, return   -4.41
+case 28: timeout                400 steps, return   -4.72
+case 29: failure (collision)     27 steps, return  -10.35
+case 30: timeout                400 steps, return   -4.40
+
+baseline =
+
+  1×8 <a href="matlab:helpPopup('table')" style="font-weight:bold">table</a>
+
+    <strong>Success_pct</strong>    <strong>Failure_pct</strong>    <strong>Timeout_pct</strong>    <strong>MeanReturn</strong>    <strong>StdReturn</strong>    <strong>MinReturn</strong>    <strong>MaxReturn</strong>    <strong>MeanFinalPosErr_cm</strong>
+    <strong>___________</strong>    <strong>___________</strong>    <strong>___________</strong>    <strong>__________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>__________________</strong>
+
+         0           33.333         66.667         -7.137       3.3221       -15.366      -4.1386           15.002      
+
+	<a href="matlab:matlab.internal.math.edMsgPublish('baseline')">Get insights using Copilot</a>
+
