@@ -12,12 +12,15 @@ no joint-limit violation and no self-collision.
 
 | Controller | Success (30 unseen cases) | Position error | Pointing error |
 |---|---|---|---|
-| SAC (Progress 3, Run 8) | 1 / 30 | 28.96 ± 16.14 cm | 56.00 ± 34.49° |
+| SAC (Run 8) | 1 / 30 | 28.96 ± 16.14 cm | 56.00 ± 34.49° |
 | TD3 (Progress 4, Run 1) | 3 / 30 | 23.26 ± 21.64 cm | 45.77 ± 35.35° |
 | Adapted IK | 30 / 30 | 1.54 ± 0.27 cm | 4.22 ± 1.62° |
 | **Improved TD3 (Run 2)** * | **30 / 30** | **1.47 ± 0.23 cm** | **3.23 ± 1.41°** |
 
 SAC, TD3 Run 1 and IK share the same environment, reward and test cases.
+
+The Progress 3 report ends with SAC Run 7 (0.015 rad per step). SAC was then retrained as Run 8 with the fixed limit of
+0.01 rad per step. The code and checkpoints in `Progress 3/` and all SAC results above are from Run 8.
 
 \* Run 2 uses a different start region, observation and reward, so its 30 cases differ and it is not directly comparable with
 the other rows. SAC has not yet been retrained in that environment. The source files call this redesign the "Team 8 recipe";
