@@ -1,0 +1,27 @@
+=== Resuming Progress 3 SAC Training from Stage 1 Checkpoint ===
+Start time: 06-Dec-2026 20:05:41 | CPU cores: 10
+
+--- Starting Stage 2: 100000 steps | seed=11 | travel=[0.07, 0.16]m | turn<=14 deg | tol=(3 cm, 14 deg) ---
+[Stage 2 | Steps   4230/100000 | Ep   25] AvgR: -10.88 | Succ:  16.0% | Lim:12 Col: 4 TO: 5 | Pos:29.6cm Ori:41.0deg | 60s
+[Stage 2 | Steps   8244/100000 | Ep   50] AvgR: -17.28 | Succ:  12.0% | Lim:18 Col: 2 TO: 2 | Pos:48.6cm Ori:84.2deg | 113s
+[Stage 2 | Steps  13021/100000 | Ep   75] AvgR: -15.55 | Succ:   8.0% | Lim:18 Col: 1 TO: 4 | Pos:36.8cm Ori:70.4deg | 189s
+[Stage 2 | Steps  19281/100000 | Ep  100] AvgR: -17.73 | Succ:   0.0% | Lim:17 Col: 0 TO: 8 | Pos:49.6cm Ori:77.6deg | 287s
+[Stage 2 | Steps  24544/100000 | Ep  125] AvgR: -12.93 | Succ:  12.0% | Lim:14 Col: 2 TO: 6 | Pos:36.5cm Ori:57.5deg | 378s
+[Stage 2 | Steps  29042/100000 | Ep  150] AvgR: -17.01 | Succ:   8.0% | Lim:20 Col: 1 TO: 2 | Pos:43.5cm Ori:69.7deg | 453s
+[Stage 2 | Steps  33514/100000 | Ep  175] AvgR: -15.04 | Succ:   8.0% | Lim:17 Col: 1 TO: 5 | Pos:34.1cm Ori:70.4deg | 552s
+[Stage 2 | Steps  38712/100000 | Ep  200] AvgR: -16.94 | Succ:   0.0% | Lim:20 Col: 1 TO: 4 | Pos:36.3cm Ori:64.1deg | 662s
+[Stage 2 | Steps  44758/100000 | Ep  225] AvgR: -14.50 | Succ:   8.0% | Lim:14 Col: 2 TO: 7 | Pos:40.9cm Ori:61.3deg | 742s
+[Stage 2 | Steps  51254/100000 | Ep  250] AvgR: -13.89 | Succ:   8.0% | Lim:13 Col: 1 TO: 9 | Pos:38.9cm Ori:63.0deg | 843s
+[Stage 2 | Steps  58524/100000 | Ep  275] AvgR: -13.80 | Succ:   4.0% | Lim:11 Col: 3 TO:10 | Pos:35.8cm Ori:65.9deg | 964s
+[Stage 2 | Steps  64528/100000 | Ep  300] AvgR: -15.91 | Succ:   0.0% | Lim:13 Col: 3 TO: 9 | Pos:40.6cm Ori:75.1deg | 1063s
+[Stage 2 | Steps  70229/100000 | Ep  325] AvgR: -17.45 | Succ:   0.0% | Lim:17 Col: 2 TO: 6 | Pos:42.2cm Ori:71.1deg | 1152s
+[Stage 2 | Steps  75344/100000 | Ep  350] AvgR: -13.91 | Succ:   8.0% | Lim:16 Col: 1 TO: 6 | Pos:32.6cm Ori:63.8deg | 1313s
+[Stage 2 | Steps  82425/100000 | Ep  375] AvgR: -14.69 | Succ:   4.0% | Lim:11 Col: 2 TO:11 | Pos:34.6cm Ori:82.9deg | 1471s
+[Stage 2 | Steps  90521/100000 | Ep  400] AvgR: -14.79 | Succ:   4.0% | Lim:11 Col: 1 TO:12 | Pos:42.1cm Ori:75.0deg | 1586s
+[Stage 2 | Steps  97398/100000 | Ep  425] AvgR: -12.55 | Succ:   8.0% | Lim: 9 Col: 3 TO:11 | Pos:28.7cm Ori:73.0deg | 1694s
+[Stage 2 | Steps 100373/100000 | Ep  435] AvgR: -14.14 | Succ:   8.0% | Lim:10 Col: 2 TO:11 | Pos:39.7cm Ori:76.8deg | 1741s
+--- Finished Stage 2 in 1740.4 s | Episodes: 435 | Steps: 100373 | Succ: 6.4% | Saved: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 3\agent1_stage2.mat ---
+
+--- Starting Stage 3: 125000 steps | seed=21 | travel=[0.10, 0.25]m | turn<=20 deg | tol=(2 cm, 10 deg) ---
+[Stage 3 | Steps   6858/125000 | Ep   25] AvgR: -16.67 | Succ:   0.0% | Lim:13 Col: 5 TO: 7 | Pos:41.2cm Ori:83.0deg | 106s
+[Stage 3 | Steps  14408/125000 | Ep   50] AvgR: -13.31 | Succ:   0.0% | Lim:10 Col: 2 TO:13 | Pos:38.4cm Ori:72.2deg | 380s

@@ -1,0 +1,3 @@
+SAC (report)       SUCCESS  1 of 30 | joint limit 15 | collision  8 | timeout  6 |  28.96 cm |  56.00 deg
+TD3 old (report)   SUCCESS  3 of 30 | joint limit 20 | collision  2 | timeout  5 |  23.25 cm |  45.86 deg
+TD3 new (Run 2)    SUCCESS 30 of 30 | joint limit  0 | collision  0 | timeout  0 |   1.47 cm |   3.23 deg

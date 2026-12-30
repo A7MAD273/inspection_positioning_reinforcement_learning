@@ -1,0 +1,16 @@
+=== MCT464 Progress 4 (Run 2 Max Accuracy): TD3 v2 (td3_v2_pilot5k) ===
+Start time: 26-Dec-2026 22:59:02 | CPU cores: 10
+TD3 v2: 2x128 ReLU (tanh->0.01 rad), ActorLR=1.0e-04, CriticLR=3.0e-04, Tau=0.005, PolicyFreq=2, LF=2, Buf=1e+06, MB=256
+Reward: pos=50, ori=15, time=-0.05, margin=-0.50 (0.15rad), effort=-0.20, smooth=-0.05, sing=-0.50, term=+100/-100/0
+
+--- Starting Stage 1: 5000 steps | seed=1 | travel=[0.01, 0.05]m | turn<=8 deg | tol=(3.0 cm, 14 deg) | expStd=0.0030->0.0010 rad ---
+[Stage 1 | Steps   1549/  5000 | Ep   20] AvgR:   24.00 | Succ:  70.0% | Lim: 2 Col: 2 TO: 2 | Pos: 22.6cm Ori: 37.8deg | 22s
+[Stage 1 | Steps   2433/  5000 | Ep   40] AvgR:  -33.37 | Succ:  50.0% | Lim: 2 Col: 8 TO: 0 | Pos: 29.3cm Ori: 47.1deg | 36s
+[Stage 1 | Steps   3276/  5000 | Ep   60] AvgR:  -31.83 | Succ:  50.0% | Lim: 2 Col: 8 TO: 0 | Pos: 28.4cm Ori: 40.7deg | 50s
+[Stage 1 | Steps   4100/  5000 | Ep   80] AvgR:  -31.19 | Succ:  50.0% | Lim: 1 Col: 9 TO: 0 | Pos: 28.0cm Ori: 41.4deg | 61s
+[Stage 1 | Steps   4750/  5000 | Ep  100] AvgR:   -5.68 | Succ:  60.0% | Lim: 2 Col: 6 TO: 0 | Pos: 23.5cm Ori: 34.9deg | 71s
+[Stage 1 | Steps   5022/  5000 | Ep  106] AvgR:  -45.45 | Succ:  45.0% | Lim: 2 Col: 9 TO: 0 | Pos: 32.2cm Ori: 45.3deg | 75s
+--- Finished Stage 1 in 75.1 s (66.9 steps/s) | Episodes: 106 | Steps: 5022 | Succ: 55.7% | Saved: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 4\run2_max_accuracy\checkpoints\td3_v2_pilot5k_stage1.mat ---
+
+Total training wall time: 75.1 s (1.3 min)
+End time: 26-Dec-2026 23:00:29

@@ -1,0 +1,9 @@
+=== MCT464 Progress 4: TD3 Curriculum Training (td3_pilot2_10k) ===
+Start time: 26-Dec-2026 20:34:53 | CPU cores: 10
+System RAM: 16.85 GB
+TD3 agent: 2x128 ReLU (tanh actor), ActorLR=3.0e-04, CriticLR=1.0e-03, Tau=5.0e-03, PolicyFreq=2, TargetFreq=2
+Buffer=50000, MB=128, LF=1, MaxMB=1, ResetBuf=0, TargetNoise=(0.15 clip 0.30), TotalBudget=10000
+
+--- Starting Stage 1: 10000 steps | seed=1 | travel=[0.04, 0.08]m | turn<=8 deg | tol=(4 cm, 18 deg) | expStd=0.20->0.05 ---
+[Stage 1 | Steps   1742/ 10000 | Ep   20] AvgR: -13.88 | Succ:  35.0% | Lim: 9 Col: 2 TO: 2 | Pos:27.4cm Ori:56.9deg | 100s
+[Stage 1 | Steps   3004/ 10000 | Ep   40] AvgR: -25.55 | Succ:  20.0% | Lim:15 Col: 1 TO: 0 | Pos:38.9cm Ori:62.4deg | 194s

@@ -1,0 +1,14 @@
+=== MCT464 Progress 3: SAC Curriculum Training (Run 3 - Stabilized) ===
+Start time: 06-Dec-2026 13:54:58 | CPU cores: 10
+SAC agent created: 2 hidden layers x 128 units, total budget = 300000 steps.
+
+--- Starting Stage 1: 75000 steps | seed=1 | travel=[0.04, 0.08]m | turn<=8 deg | tol=(4 cm, 18 deg) ---
+[Stage 1 | Steps   3404/ 75000 | Ep   25] AvgR:  -5.33 | Succ:  32.0% | Lim:11 Col: 1 TO: 5 | Pos:21.9cm Ori:34.7deg | 166s
+[Stage 1 | Steps   5268/ 75000 | Ep   50] AvgR:  -6.66 | Succ:  32.0% | Lim:12 Col: 4 TO: 1 | Pos:25.3cm Ori:49.5deg | 535s
+[Stage 1 | Steps   6529/ 75000 | Ep   75] AvgR:  -4.63 | Succ:  40.0% | Lim:11 Col: 4 TO: 0 | Pos:20.4cm Ori:42.2deg | 870s
+[Stage 1 | Steps   8389/ 75000 | Ep  100] AvgR: -10.49 | Succ:  16.0% | Lim:12 Col: 9 TO: 0 | Pos:28.0cm Ori:44.6deg | 1475s
+[Stage 1 | Steps  11771/ 75000 | Ep  125] AvgR: -10.32 | Succ:  28.0% | Lim:14 Col: 3 TO: 1 | Pos:43.9cm Ori:60.6deg | 3005s
+[Stage 1 | Steps  14224/ 75000 | Ep  150] AvgR:  -8.04 | Succ:  28.0% | Lim:12 Col: 5 TO: 1 | Pos:27.8cm Ori:45.0deg | 4725s
+[Stage 1 | Steps  16816/ 75000 | Ep  175] AvgR: -11.06 | Succ:  20.0% | Lim:13 Col: 6 TO: 1 | Pos:40.3cm Ori:60.1deg | 6898s
+[Stage 1 | Steps  19803/ 75000 | Ep  200] AvgR:  -8.66 | Succ:  32.0% | Lim:15 Col: 2 TO: 0 | Pos:35.5cm Ori:58.6deg | 10521s
+[Stage 1 | Steps  21835/ 75000 | Ep  225] AvgR:  -7.82 | Succ:  32.0% | Lim:11 Col: 6 TO: 0 | Pos:31.2cm Ori:58.6deg | 14849s

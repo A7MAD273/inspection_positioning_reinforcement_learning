@@ -1,0 +1,9 @@
+=== Progress 3: 5,000-Step Pilot Verification ===
+Start: 06-Dec-2026 18:45:25 | CPU cores: 10
+Env-only 200 steps (incl. checkCollision): 0.929 s (4.65 ms/step)
+[Pilot-S1 | Steps   1700/  5000 | Ep   10] AvgR:  -7.54 | Succ:  40.0% | Lim: 4 Col: 0 TO: 2 | Pos:30.0cm Ori:52.1deg | 14s
+[Pilot-S1 | Steps   3471/  5000 | Ep   20] AvgR:   2.61 | Succ:  60.0% | Lim: 0 Col: 0 TO: 4 | Pos:11.5cm Ori:22.3deg | 110s
+[Pilot-S1 | Steps   5075/  5000 | Ep   25] AvgR:  -1.11 | Succ:  40.0% | Lim: 0 Col: 0 TO: 6 | Pos:14.8cm Ori:30.6deg | 284s
+Pilot finished: 5075 steps (25 episodes) in 284.03 s -> 17.9 steps/s
+Projected 300,000 steps: 279.8 min
+Pilot Outcomes: Succ=44.0% | LimFail=4 | ColFail=0 | Timeout=10

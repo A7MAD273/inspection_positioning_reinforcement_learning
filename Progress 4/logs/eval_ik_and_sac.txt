@@ -1,0 +1,96 @@
+=== MCT464 Progress 4: Adapted IK & SAC Evaluation ===
+Start time: 26-Dec-2026 20:24:50 | CPU cores: 10
+Generated 30 unseen evaluation cases with evalSeed = 2.
+Generated 10 tuning cases with tuningSeed = 3.
+
+--- Evaluating Adapted IK Controller on 30 Unseen Cases (evalSeed = 2) ---
+  Case  1: success                |   8 steps ( 0.40s) | Wall=0.575s | R= 27.65 | Pos= 1.38 cm | Ori= 5.38 deg | Peak|dq|=0.0100
+  Case  2: success                |  10 steps ( 0.50s) | Wall=0.123s | R= 26.87 | Pos= 1.70 cm | Ori= 6.27 deg | Peak|dq|=0.0100
+  Case  3: success                |   9 steps ( 0.45s) | Wall=0.113s | R= 28.29 | Pos= 1.67 cm | Ori= 6.17 deg | Peak|dq|=0.0100
+  Case  4: success                |   6 steps ( 0.30s) | Wall=0.101s | R= 28.33 | Pos= 1.29 cm | Ori= 3.44 deg | Peak|dq|=0.0100
+  Case  5: success                |   6 steps ( 0.30s) | Wall=0.133s | R= 27.79 | Pos= 1.40 cm | Ori= 4.56 deg | Peak|dq|=0.0100
+  Case  6: success                |   7 steps ( 0.35s) | Wall=0.125s | R= 28.29 | Pos= 1.28 cm | Ori= 3.60 deg | Peak|dq|=0.0100
+  Case  7: success                |   9 steps ( 0.45s) | Wall=0.114s | R= 28.61 | Pos= 1.05 cm | Ori= 4.91 deg | Peak|dq|=0.0100
+  Case  8: success                |   8 steps ( 0.40s) | Wall=0.144s | R= 27.86 | Pos= 1.53 cm | Ori= 4.12 deg | Peak|dq|=0.0100
+  Case  9: success                |   8 steps ( 0.40s) | Wall=0.113s | R= 29.45 | Pos= 1.07 cm | Ori= 3.50 deg | Peak|dq|=0.0100
+  Case 10: success                |   9 steps ( 0.45s) | Wall=0.127s | R= 27.22 | Pos= 1.83 cm | Ori= 1.66 deg | Peak|dq|=0.0100
+  Case 11: success                |   7 steps ( 0.35s) | Wall=0.095s | R= 28.27 | Pos= 1.64 cm | Ori= 3.44 deg | Peak|dq|=0.0100
+  Case 12: success                |   8 steps ( 0.40s) | Wall=0.130s | R= 28.16 | Pos= 1.93 cm | Ori= 5.20 deg | Peak|dq|=0.0100
+  Case 13: success                |  10 steps ( 0.50s) | Wall=0.100s | R= 27.02 | Pos= 1.64 cm | Ori= 2.43 deg | Peak|dq|=0.0100
+  Case 14: success                |   9 steps ( 0.45s) | Wall=0.172s | R= 28.35 | Pos= 1.90 cm | Ori= 5.14 deg | Peak|dq|=0.0100
+  Case 15: success                |  11 steps ( 0.55s) | Wall=0.181s | R= 28.35 | Pos= 1.51 cm | Ori= 6.63 deg | Peak|dq|=0.0100
+  Case 16: success                |   9 steps ( 0.45s) | Wall=0.181s | R= 27.69 | Pos= 1.51 cm | Ori= 3.53 deg | Peak|dq|=0.0100
+  Case 17: success                |   7 steps ( 0.35s) | Wall=0.084s | R= 28.11 | Pos= 1.17 cm | Ori= 2.74 deg | Peak|dq|=0.0100
+  Case 18: success                |   8 steps ( 0.40s) | Wall=0.119s | R= 28.35 | Pos= 1.09 cm | Ori= 6.37 deg | Peak|dq|=0.0100
+  Case 19: success                |   7 steps ( 0.35s) | Wall=0.093s | R= 28.54 | Pos= 1.96 cm | Ori= 4.50 deg | Peak|dq|=0.0100
+  Case 20: success                |  10 steps ( 0.50s) | Wall=0.115s | R= 27.12 | Pos= 1.38 cm | Ori= 5.42 deg | Peak|dq|=0.0100
+  Case 21: success                |   7 steps ( 0.35s) | Wall=0.089s | R= 28.56 | Pos= 1.67 cm | Ori= 4.19 deg | Peak|dq|=0.0100
+  Case 22: success                |  12 steps ( 0.60s) | Wall=0.219s | R= 28.73 | Pos= 1.70 cm | Ori= 4.82 deg | Peak|dq|=0.0100
+  Case 23: success                |   8 steps ( 0.40s) | Wall=0.086s | R= 27.99 | Pos= 1.92 cm | Ori= 4.78 deg | Peak|dq|=0.0100
+  Case 24: success                |   8 steps ( 0.40s) | Wall=0.087s | R= 28.80 | Pos= 1.74 cm | Ori= 4.80 deg | Peak|dq|=0.0100
+  Case 25: success                |   8 steps ( 0.40s) | Wall=0.081s | R= 27.24 | Pos= 1.48 cm | Ori= 0.82 deg | Peak|dq|=0.0100
+  Case 26: success                |   9 steps ( 0.45s) | Wall=0.090s | R= 27.37 | Pos= 1.95 cm | Ori= 7.85 deg | Peak|dq|=0.0100
+  Case 27: success                |   7 steps ( 0.35s) | Wall=0.077s | R= 27.61 | Pos= 1.74 cm | Ori= 2.48 deg | Peak|dq|=0.0100
+  Case 28: success                |   8 steps ( 0.40s) | Wall=0.088s | R= 27.65 | Pos= 1.41 cm | Ori= 1.82 deg | Peak|dq|=0.0100
+  Case 29: success                |   8 steps ( 0.40s) | Wall=0.097s | R= 28.40 | Pos= 1.29 cm | Ori= 3.34 deg | Peak|dq|=0.0100
+  Case 30: success                |   9 steps ( 0.45s) | Wall=0.113s | R= 27.77 | Pos= 1.47 cm | Ori= 2.72 deg | Peak|dq|=0.0100
+SUMMARY [Adapted IK (30 eval cases, seed 2)]: Succ=100.0% | Lim=0.0% | Col=0.0% | TO=0.0%
+  Return: 28.02 +/- 0.60 | PosErr: 1.54 +/- 0.27 cm | OriErr: 4.22 +/- 1.62 deg
+  Steps: 8.3 +/- 1.4 | SimTime: 0.42 +/- 0.07 s | WallTime: 0.132 +/- 0.090 s
+  Per-joint |dq|: mean=0.0100, peak=0.0100 rad | L2 ||dq||: mean=0.0212, peak=0.0265 rad | SumActionDiffSq=9.50
+
+--- Evaluating Adapted IK Controller on 10 Tuning Cases (tuningSeed = 3) ---
+  Case  1: success                |   7 steps ( 0.35s) | Wall=0.145s | R= 28.06 | Pos= 1.40 cm | Ori= 1.77 deg | Peak|dq|=0.0100
+  Case  2: success                |  11 steps ( 0.55s) | Wall=0.111s | R= 27.24 | Pos= 1.69 cm | Ori= 1.84 deg | Peak|dq|=0.0100
+  Case  3: success                |   7 steps ( 0.35s) | Wall=0.091s | R= 28.67 | Pos= 1.11 cm | Ori= 1.32 deg | Peak|dq|=0.0100
+  Case  4: success                |   7 steps ( 0.35s) | Wall=0.125s | R= 28.16 | Pos= 1.27 cm | Ori= 0.72 deg | Peak|dq|=0.0100
+  Case  5: success                |   8 steps ( 0.40s) | Wall=0.152s | R= 27.91 | Pos= 1.58 cm | Ori= 8.02 deg | Peak|dq|=0.0100
+  Case  6: success                |   9 steps ( 0.45s) | Wall=0.127s | R= 29.23 | Pos= 1.07 cm | Ori= 2.38 deg | Peak|dq|=0.0100
+  Case  7: success                |   7 steps ( 0.35s) | Wall=0.130s | R= 28.92 | Pos= 1.45 cm | Ori= 4.19 deg | Peak|dq|=0.0100
+  Case  8: success                |   8 steps ( 0.40s) | Wall=0.106s | R= 27.48 | Pos= 1.79 cm | Ori= 2.52 deg | Peak|dq|=0.0100
+  Case  9: success                |   8 steps ( 0.40s) | Wall=0.104s | R= 28.40 | Pos= 0.99 cm | Ori= 3.05 deg | Peak|dq|=0.0100
+  Case 10: success                |   8 steps ( 0.40s) | Wall=0.156s | R= 28.05 | Pos= 1.57 cm | Ori= 5.81 deg | Peak|dq|=0.0100
+SUMMARY [Adapted IK (10 tune cases, seed 3)]: Succ=100.0% | Lim=0.0% | Col=0.0% | TO=0.0%
+  Return: 28.21 +/- 0.61 | PosErr: 1.39 +/- 0.27 cm | OriErr: 3.16 +/- 2.26 deg
+  Steps: 8.0 +/- 1.2 | SimTime: 0.40 +/- 0.06 s | WallTime: 0.125 +/- 0.022 s
+  Per-joint |dq|: mean=0.0100, peak=0.0100 rad | L2 ||dq||: mean=0.0213, peak=0.0265 rad | SumActionDiffSq=9.30
+
+--- Evaluating Frozen Progress 3 SAC on 30 Unseen Cases (evalSeed = 2) ---
+Loading SAC checkpoint: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 3\checkpoints\agent1_stage3.mat
+  Case  1: failure (joint limit)  | 126 steps ( 6.30s) | Wall=10.980s | R=-29.37 | Pos=12.57 cm | Ori=38.92 deg | Peak|dq|=0.0099
+  Case  2: failure (joint limit)  |  93 steps ( 4.65s) | Wall=2.188s | R=-32.70 | Pos=48.07 cm | Ori=16.74 deg | Peak|dq|=0.0100
+  Case  3: failure (joint limit)  | 270 steps (13.50s) | Wall=6.107s | R=-36.31 | Pos=25.51 cm | Ori=71.48 deg | Peak|dq|=0.0100
+  Case  4: failure (joint limit)  |  65 steps ( 3.25s) | Wall=1.305s | R=-33.69 | Pos=25.34 cm | Ori=85.88 deg | Peak|dq|=0.0100
+  Case  5: timeout                | 400 steps (20.00s) | Wall=2.964s | R= -7.04 | Pos= 7.30 cm | Ori=16.76 deg | Peak|dq|=0.0099
+  Case  6: timeout                | 400 steps (20.00s) | Wall=2.590s | R=-16.22 | Pos= 9.98 cm | Ori=122.14 deg | Peak|dq|=0.0100
+  Case  7: failure (collision)    |  70 steps ( 3.50s) | Wall=0.297s | R=-26.73 | Pos=11.44 cm | Ori=34.05 deg | Peak|dq|=0.0100
+  Case  8: failure (joint limit)  | 399 steps (19.95s) | Wall=2.080s | R=-35.74 | Pos=15.99 cm | Ori=44.68 deg | Peak|dq|=0.0100
+  Case  9: failure (joint limit)  |  91 steps ( 4.55s) | Wall=0.567s | R=-28.84 | Pos=23.17 cm | Ori=41.08 deg | Peak|dq|=0.0098
+  Case 10: failure (collision)    |  33 steps ( 1.65s) | Wall=0.220s | R=-29.93 | Pos=32.22 cm | Ori=25.92 deg | Peak|dq|=0.0100
+  Case 11: failure (joint limit)  |  50 steps ( 2.50s) | Wall=0.313s | R=-30.90 | Pos=24.46 cm | Ori=59.02 deg | Peak|dq|=0.0100
+  Case 12: failure (collision)    | 197 steps ( 9.85s) | Wall=1.067s | R=-33.39 | Pos=25.71 cm | Ori=53.25 deg | Peak|dq|=0.0100
+  Case 13: failure (collision)    |  60 steps ( 3.00s) | Wall=0.280s | R=-26.93 | Pos=10.42 cm | Ori=21.16 deg | Peak|dq|=0.0100
+  Case 14: failure (joint limit)  |  65 steps ( 3.25s) | Wall=0.270s | R=-29.36 | Pos=21.99 cm | Ori=45.61 deg | Peak|dq|=0.0099
+  Case 15: failure (joint limit)  | 128 steps ( 6.40s) | Wall=0.529s | R=-37.62 | Pos=54.36 cm | Ori=71.54 deg | Peak|dq|=0.0100
+  Case 16: failure (joint limit)  |  53 steps ( 2.65s) | Wall=0.243s | R=-33.82 | Pos=35.76 cm | Ori=65.93 deg | Peak|dq|=0.0100
+  Case 17: failure (joint limit)  | 252 steps (12.60s) | Wall=1.060s | R=-35.26 | Pos=22.71 cm | Ori=59.50 deg | Peak|dq|=0.0099
+  Case 18: timeout                | 400 steps (20.00s) | Wall=1.806s | R= -6.55 | Pos=12.12 cm | Ori=10.99 deg | Peak|dq|=0.0100
+  Case 19: success                |   7 steps ( 0.35s) | Wall=0.034s | R= 28.77 | Pos= 1.72 cm | Ori= 2.38 deg | Peak|dq|=0.0100
+  Case 20: failure (collision)    |  72 steps ( 3.60s) | Wall=0.363s | R=-34.70 | Pos=38.25 cm | Ori=63.30 deg | Peak|dq|=0.0100
+  Case 21: failure (collision)    | 203 steps (10.15s) | Wall=1.065s | R=-42.26 | Pos=41.55 cm | Ori=129.22 deg | Peak|dq|=0.0100
+  Case 22: timeout                | 400 steps (20.00s) | Wall=1.856s | R=-21.88 | Pos=34.83 cm | Ori=152.45 deg | Peak|dq|=0.0098
+  Case 23: failure (joint limit)  | 395 steps (19.75s) | Wall=1.879s | R=-47.16 | Pos=67.76 cm | Ori=90.70 deg | Peak|dq|=0.0100
+  Case 24: timeout                | 400 steps (20.00s) | Wall=1.759s | R= -9.63 | Pos=14.83 cm | Ori=46.10 deg | Peak|dq|=0.0100
+  Case 25: failure (joint limit)  | 118 steps ( 5.90s) | Wall=0.510s | R=-37.09 | Pos=41.43 cm | Ori=70.62 deg | Peak|dq|=0.0100
+  Case 26: failure (collision)    | 224 steps (11.20s) | Wall=0.979s | R=-36.19 | Pos=40.14 cm | Ori=48.38 deg | Peak|dq|=0.0100
+  Case 27: failure (joint limit)  |  89 steps ( 4.45s) | Wall=0.417s | R=-37.07 | Pos=55.73 cm | Ori=58.59 deg | Peak|dq|=0.0100
+  Case 28: timeout                | 400 steps (20.00s) | Wall=1.689s | R=-15.25 | Pos=33.92 cm | Ori=61.23 deg | Peak|dq|=0.0100
+  Case 29: failure (joint limit)  | 204 steps (10.20s) | Wall=0.930s | R=-34.54 | Pos=47.67 cm | Ori=26.54 deg | Peak|dq|=0.0100
+  Case 30: failure (collision)    | 129 steps ( 6.45s) | Wall=0.624s | R=-32.95 | Pos=31.84 cm | Ori=45.83 deg | Peak|dq|=0.0099
+SUMMARY [Progress 3 SAC (30 eval cases, seed 2)]: Succ=3.3% | Lim=50.0% | Col=26.7% | TO=20.0%
+  Return: -27.68 +/- 14.53 | PosErr: 28.96 +/- 16.14 cm | OriErr: 56.00 +/- 34.49 deg
+  Steps: 193.1 +/- 141.6 | SimTime: 9.65 +/- 7.08 s | WallTime: 1.566 +/- 2.150 s
+  Per-joint |dq|: mean=0.0095, peak=0.0100 rad | L2 ||dq||: mean=0.0187, peak=0.0254 rad | SumActionDiffSq=7.15
+
+Saved results to C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 4\checkpoints\ik_and_sac_eval.mat
+End time: 26-Dec-2026 20:26:13

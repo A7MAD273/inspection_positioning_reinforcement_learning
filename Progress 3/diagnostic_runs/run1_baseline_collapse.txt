@@ -1,0 +1,13 @@
+=== MCT464 Progress 3: SAC Curriculum Training ===
+Start time: 05-Dec-2026 19:44:33
+SAC agent created: 2 hidden layers x 128 units, total budget = 300000 steps.
+
+--- Starting Stage 1: 75000 steps | seed=1 | travel=[0.05, 0.15]m | turn<=12 deg | tol=(4 cm, 18 deg) ---
+[Stage 1 | Steps   6547/ 75000 | Ep   25] AvgR:  -8.13 | Succ:  16.0% | Lim: 9 Col: 1 TO:11 | Pos:26.9cm Ori:56.3deg | 48s
+[Stage 1 | Steps  11886/ 75000 | Ep   50] AvgR:  -0.02 | Succ:  48.0% | Lim: 3 Col: 1 TO: 9 | Pos:12.8cm Ori:32.2deg | 93s
+[Stage 1 | Steps  18647/ 75000 | Ep   75] AvgR:  -0.68 | Succ:  40.0% | Lim: 2 Col: 0 TO:13 | Pos:11.8cm Ori:27.8deg | 152s
+[Stage 1 | Steps  24745/ 75000 | Ep  100] AvgR:  -5.24 | Succ:  20.0% | Lim: 6 Col: 1 TO:13 | Pos:17.1cm Ori:42.1deg | 226s
+[Stage 1 | Steps  30322/ 75000 | Ep  125] AvgR:  -4.91 | Succ:  28.0% | Lim: 7 Col: 2 TO: 9 | Pos:17.6cm Ori:42.1deg | 308s
+[Stage 1 | Steps  35831/ 75000 | Ep  150] AvgR:  -5.59 | Succ:  24.0% | Lim: 7 Col: 0 TO:12 | Pos:25.1cm Ori:56.2deg | 396s
+[Stage 1 | Steps  40995/ 75000 | Ep  175] AvgR:  -8.76 | Succ:  24.0% | Lim: 7 Col: 6 TO: 6 | Pos:32.7cm Ori:74.8deg | 551s
+[Stage 1 | Steps  45472/ 75000 | Ep  200] AvgR: -11.44 | Succ:  16.0% | Lim:13 Col: 4 TO: 4 | Pos:39.8cm Ori:69.4deg | 801s

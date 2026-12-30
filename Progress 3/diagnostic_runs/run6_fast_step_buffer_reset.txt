@@ -1,0 +1,120 @@
+=== MCT464 Progress 3: SAC Curriculum Training (Run 6 - Final 300k) ===
+Start time: 06-Dec-2026 23:28:25 | CPU cores: 10
+System RAM: 16.85 GB
+SAC agent created: 2 hidden layers x 128 units, LF=1, MaxMB=1, ResetBuf=true, maxInc=0.025, total budget = 300000 steps.
+
+--- Starting Stage 1: 75000 steps | seed=1 | travel=[0.04, 0.08]m | turn<=8 deg | tol=(4 cm, 18 deg) ---
+[Stage 1 | Steps   2359/ 75000 | Ep   25] AvgR:  -0.74 | Succ:  52.0% | Lim: 8 Col: 3 TO: 1 | Pos:23.5cm Ori:46.8deg | 56s
+[Stage 1 | Steps   6331/ 75000 | Ep   50] AvgR:  -3.89 | Succ:  40.0% | Lim: 9 Col: 1 TO: 5 | Pos:18.7cm Ori:50.5deg | 159s
+[Stage 1 | Steps   8909/ 75000 | Ep   75] AvgR:   8.09 | Succ:  68.0% | Lim: 3 Col: 2 TO: 3 | Pos:12.7cm Ori:21.8deg | 231s
+[Stage 1 | Steps  11234/ 75000 | Ep  100] AvgR:  -1.07 | Succ:  48.0% | Lim: 9 Col: 3 TO: 1 | Pos:15.6cm Ori:50.1deg | 299s
+[Stage 1 | Steps  14514/ 75000 | Ep  125] AvgR:  -3.10 | Succ:  40.0% | Lim: 9 Col: 4 TO: 2 | Pos:15.2cm Ori:43.1deg | 404s
+[Stage 1 | Steps  17159/ 75000 | Ep  150] AvgR:  -6.35 | Succ:  32.0% | Lim:11 Col: 3 TO: 3 | Pos:21.0cm Ori:48.2deg | 482s
+[Stage 1 | Steps  19007/ 75000 | Ep  175] AvgR:   2.21 | Succ:  52.0% | Lim: 8 Col: 2 TO: 2 | Pos:17.9cm Ori:26.9deg | 537s
+[Stage 1 | Steps  20742/ 75000 | Ep  200] AvgR:  -3.39 | Succ:  40.0% | Lim:12 Col: 2 TO: 1 | Pos:20.8cm Ori:42.0deg | 590s
+[Stage 1 | Steps  23654/ 75000 | Ep  225] AvgR:  -5.19 | Succ:  32.0% | Lim:13 Col: 1 TO: 3 | Pos:15.4cm Ori:44.7deg | 676s
+[Stage 1 | Steps  27236/ 75000 | Ep  250] AvgR:  -2.37 | Succ:  36.0% | Lim: 9 Col: 3 TO: 4 | Pos:14.7cm Ori:29.4deg | 781s
+[Stage 1 | Steps  29024/ 75000 | Ep  275] AvgR:   4.57 | Succ:  60.0% | Lim: 8 Col: 1 TO: 1 | Pos:12.7cm Ori:27.9deg | 835s
+[Stage 1 | Steps  30634/ 75000 | Ep  300] AvgR:  -4.08 | Succ:  40.0% | Lim:12 Col: 2 TO: 1 | Pos:27.0cm Ori:40.1deg | 880s
+[Stage 1 | Steps  32609/ 75000 | Ep  325] AvgR:  -4.06 | Succ:  36.0% | Lim:13 Col: 2 TO: 1 | Pos:19.0cm Ori:38.8deg | 943s
+[Stage 1 | Steps  35727/ 75000 | Ep  350] AvgR:  -2.70 | Succ:  40.0% | Lim:10 Col: 1 TO: 4 | Pos:18.7cm Ori:37.8deg | 1033s
+[Stage 1 | Steps  37485/ 75000 | Ep  375] AvgR:   3.46 | Succ:  60.0% | Lim:10 Col: 0 TO: 0 | Pos:13.2cm Ori:37.3deg | 1084s
+[Stage 1 | Steps  39972/ 75000 | Ep  400] AvgR:  -0.15 | Succ:  48.0% | Lim: 7 Col: 3 TO: 3 | Pos:21.9cm Ori:33.6deg | 1157s
+[Stage 1 | Steps  40785/ 75000 | Ep  425] AvgR:   1.84 | Succ:  52.0% | Lim: 8 Col: 4 TO: 0 | Pos:14.8cm Ori:31.5deg | 1194s
+[Stage 1 | Steps  43084/ 75000 | Ep  450] AvgR:  -0.89 | Succ:  44.0% | Lim:10 Col: 3 TO: 1 | Pos:13.9cm Ori:34.4deg | 1279s
+[Stage 1 | Steps  46151/ 75000 | Ep  475] AvgR:  -4.97 | Succ:  36.0% | Lim:13 Col: 0 TO: 3 | Pos:16.5cm Ori:57.2deg | 1372s
+[Stage 1 | Steps  49184/ 75000 | Ep  500] AvgR:   0.16 | Succ:  48.0% | Lim: 8 Col: 1 TO: 4 | Pos:15.8cm Ori:44.2deg | 1468s
+[Stage 1 | Steps  53005/ 75000 | Ep  525] AvgR:  -4.42 | Succ:  36.0% | Lim: 9 Col: 2 TO: 5 | Pos:20.0cm Ori:47.9deg | 1597s
+[Stage 1 | Steps  55937/ 75000 | Ep  550] AvgR:   4.33 | Succ:  56.0% | Lim: 6 Col: 1 TO: 4 | Pos:13.4cm Ori:29.4deg | 1683s
+[Stage 1 | Steps  58850/ 75000 | Ep  575] AvgR:  -3.91 | Succ:  32.0% | Lim:10 Col: 4 TO: 3 | Pos:14.4cm Ori:36.8deg | 1779s
+[Stage 1 | Steps  61921/ 75000 | Ep  600] AvgR:  -0.69 | Succ:  44.0% | Lim: 8 Col: 2 TO: 4 | Pos:18.3cm Ori:32.0deg | 1873s
+[Stage 1 | Steps  64228/ 75000 | Ep  625] AvgR:   2.49 | Succ:  52.0% | Lim: 7 Col: 2 TO: 3 | Pos:13.9cm Ori:34.0deg | 1947s
+[Stage 1 | Steps  67966/ 75000 | Ep  650] AvgR:  -0.08 | Succ:  40.0% | Lim: 4 Col: 4 TO: 7 | Pos:13.4cm Ori:32.2deg | 2059s
+[Stage 1 | Steps  70932/ 75000 | Ep  675] AvgR:   0.10 | Succ:  44.0% | Lim: 8 Col: 3 TO: 3 | Pos:11.7cm Ori:32.6deg | 2153s
+[Stage 1 | Steps  73727/ 75000 | Ep  700] AvgR:   1.03 | Succ:  48.0% | Lim: 9 Col: 1 TO: 3 | Pos:13.3cm Ori:35.5deg | 2240s
+[Stage 1 | Steps  75032/ 75000 | Ep  713] AvgR:  -0.42 | Succ:  44.0% | Lim: 9 Col: 2 TO: 3 | Pos:13.4cm Ori:38.3deg | 2280s
+--- Finished Stage 1 in 2280.2 s | Episodes: 713 | Steps: 75032 | Succ: 44.9% | Saved: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 3\agent1_stage1.mat ---
+
+--- Starting Stage 2: 100000 steps | seed=11 | travel=[0.06, 0.15]m | turn<=14 deg | tol=(3 cm, 14 deg) ---
+[Stage 2 | Steps   2700/100000 | Ep   25] AvgR: -13.44 | Succ:  20.0% | Lim:17 Col: 2 TO: 1 | Pos:28.4cm Ori:72.8deg | 58s
+[Stage 2 | Steps   5162/100000 | Ep   50] AvgR: -18.48 | Succ:  12.0% | Lim:15 Col: 7 TO: 0 | Pos:40.9cm Ori:81.7deg | 134s
+[Stage 2 | Steps   6880/100000 | Ep   75] AvgR:  -8.56 | Succ:  32.0% | Lim:14 Col: 3 TO: 0 | Pos:27.5cm Ori:64.9deg | 184s
+[Stage 2 | Steps   9065/100000 | Ep  100] AvgR: -13.42 | Succ:  16.0% | Lim:16 Col: 4 TO: 1 | Pos:28.0cm Ori:57.7deg | 249s
+[Stage 2 | Steps  12394/100000 | Ep  125] AvgR: -12.88 | Succ:  16.0% | Lim:17 Col: 2 TO: 2 | Pos:20.3cm Ori:68.8deg | 352s
+[Stage 2 | Steps  15895/100000 | Ep  150] AvgR: -14.95 | Succ:   8.0% | Lim:16 Col: 3 TO: 4 | Pos:24.9cm Ori:64.9deg | 460s
+[Stage 2 | Steps  18480/100000 | Ep  175] AvgR: -16.25 | Succ:   8.0% | Lim:22 Col: 0 TO: 1 | Pos:28.7cm Ori:65.6deg | 548s
+[Stage 2 | Steps  20528/100000 | Ep  200] AvgR: -11.65 | Succ:  20.0% | Lim:18 Col: 1 TO: 1 | Pos:27.4cm Ori:57.2deg | 618s
+[Stage 2 | Steps  23571/100000 | Ep  225] AvgR: -14.63 | Succ:  16.0% | Lim:20 Col: 0 TO: 1 | Pos:29.1cm Ori:69.4deg | 732s
+[Stage 2 | Steps  27205/100000 | Ep  250] AvgR: -14.72 | Succ:  16.0% | Lim:19 Col: 1 TO: 1 | Pos:24.9cm Ori:74.4deg | 876s
+[Stage 2 | Steps  30547/100000 | Ep  275] AvgR:  -7.69 | Succ:  28.0% | Lim:12 Col: 4 TO: 2 | Pos:19.7cm Ori:49.2deg | 1014s
+[Stage 2 | Steps  35100/100000 | Ep  300] AvgR:  -9.04 | Succ:  24.0% | Lim:11 Col: 2 TO: 6 | Pos:19.8cm Ori:63.2deg | 1221s
+[Stage 2 | Steps  40293/100000 | Ep  325] AvgR: -15.47 | Succ:   4.0% | Lim:13 Col: 4 TO: 7 | Pos:21.5cm Ori:71.8deg | 1471s
+[Stage 2 | Steps  44935/100000 | Ep  350] AvgR:  -8.36 | Succ:  20.0% | Lim:10 Col: 3 TO: 7 | Pos:16.0cm Ori:55.7deg | 1704s
+[Stage 2 | Steps  49567/100000 | Ep  375] AvgR:  -4.74 | Succ:  28.0% | Lim: 9 Col: 2 TO: 7 | Pos:14.2cm Ori:45.4deg | 1919s
+[Stage 2 | Steps  56632/100000 | Ep  400] AvgR:  -9.86 | Succ:  12.0% | Lim: 8 Col: 1 TO:13 | Pos:18.1cm Ori:58.7deg | 2294s
+[Stage 2 | Steps  61570/100000 | Ep  425] AvgR: -10.75 | Succ:  20.0% | Lim:11 Col: 1 TO: 8 | Pos:24.4cm Ori:65.5deg | 2535s
+[Stage 2 | Steps  68245/100000 | Ep  450] AvgR:  -9.20 | Succ:  12.0% | Lim: 8 Col: 1 TO:13 | Pos:20.2cm Ori:53.2deg | 2876s
+[Stage 2 | Steps  72985/100000 | Ep  475] AvgR:  -8.66 | Succ:  20.0% | Lim:14 Col: 0 TO: 6 | Pos:19.5cm Ori:49.5deg | 3111s
+[Stage 2 | Steps  79095/100000 | Ep  500] AvgR:  -4.22 | Succ:  24.0% | Lim: 4 Col: 2 TO:13 | Pos:21.2cm Ori:40.2deg | 3421s
+[Stage 2 | Steps  85078/100000 | Ep  525] AvgR:  -4.09 | Succ:  24.0% | Lim: 6 Col: 2 TO:11 | Pos:17.1cm Ori:33.9deg | 3720s
+[Stage 2 | Steps  90647/100000 | Ep  550] AvgR: -10.96 | Succ:   8.0% | Lim:11 Col: 3 TO: 9 | Pos:19.4cm Ori:49.3deg | 3998s
+[Stage 2 | Steps  96435/100000 | Ep  575] AvgR:  -5.34 | Succ:  20.0% | Lim: 9 Col: 0 TO:11 | Pos:18.9cm Ori:32.9deg | 4289s
+[Stage 2 | Steps 100352/100000 | Ep  589] AvgR:  -5.30 | Succ:  16.0% | Lim: 8 Col: 0 TO:13 | Pos:17.5cm Ori:31.7deg | 4489s
+--- Finished Stage 2 in 4489.1 s | Episodes: 589 | Steps: 100352 | Succ: 17.7% | Saved: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 3\agent1_stage2.mat ---
+
+--- Starting Stage 3: 125000 steps | seed=21 | travel=[0.10, 0.25]m | turn<=20 deg | tol=(2 cm, 10 deg) ---
+[Stage 3 | Steps   6131/125000 | Ep   25] AvgR: -13.72 | Succ:   4.0% | Lim:11 Col: 4 TO: 9 | Pos:28.6cm Ori:55.2deg | 270s
+[Stage 3 | Steps  10779/125000 | Ep   50] AvgR:  -9.34 | Succ:  12.0% | Lim:15 Col: 1 TO: 6 | Pos:22.7cm Ori:51.9deg | 509s
+[Stage 3 | Steps  14858/125000 | Ep   75] AvgR: -12.46 | Succ:   8.0% | Lim:18 Col: 0 TO: 5 | Pos:28.7cm Ori:47.4deg | 712s
+[Stage 3 | Steps  19034/125000 | Ep  100] AvgR:  -8.90 | Succ:  16.0% | Lim:13 Col: 2 TO: 6 | Pos:24.2cm Ori:51.3deg | 927s
+[Stage 3 | Steps  24240/125000 | Ep  125] AvgR: -13.38 | Succ:   8.0% | Lim:16 Col: 0 TO: 7 | Pos:28.2cm Ori:64.6deg | 1206s
+[Stage 3 | Steps  30057/125000 | Ep  150] AvgR: -10.37 | Succ:   4.0% | Lim:12 Col: 2 TO:10 | Pos:22.5cm Ori:47.1deg | 1537s
+[Stage 3 | Steps  36302/125000 | Ep  175] AvgR: -10.71 | Succ:   8.0% | Lim: 9 Col: 3 TO:11 | Pos:24.2cm Ori:58.3deg | 1909s
+[Stage 3 | Steps  40858/125000 | Ep  200] AvgR:  -6.05 | Succ:  16.0% | Lim:11 Col: 2 TO: 8 | Pos:17.5cm Ori:33.4deg | 2197s
+[Stage 3 | Steps  47025/125000 | Ep  225] AvgR:  -6.97 | Succ:   8.0% | Lim:11 Col: 0 TO:12 | Pos:19.7cm Ori:40.7deg | 2591s
+[Stage 3 | Steps  51836/125000 | Ep  250] AvgR:  -2.17 | Succ:  20.0% | Lim: 9 Col: 2 TO: 9 | Pos:13.6cm Ori:28.9deg | 2895s
+[Stage 3 | Steps  56960/125000 | Ep  275] AvgR:  -5.69 | Succ:  20.0% | Lim:10 Col: 3 TO: 7 | Pos:19.7cm Ori:40.0deg | 3197s
+[Stage 3 | Steps  63538/125000 | Ep  300] AvgR:  -5.48 | Succ:   8.0% | Lim: 9 Col: 0 TO:14 | Pos:15.3cm Ori:29.8deg | 3604s
+[Stage 3 | Steps  68287/125000 | Ep  325] AvgR:  -5.96 | Succ:  24.0% | Lim:14 Col: 0 TO: 5 | Pos:24.6cm Ori:40.5deg | 3883s
+[Stage 3 | Steps  72142/125000 | Ep  350] AvgR:  -1.19 | Succ:  32.0% | Lim:11 Col: 1 TO: 5 | Pos:16.6cm Ori:34.7deg | 4109s
+[Stage 3 | Steps  76646/125000 | Ep  375] AvgR: -10.78 | Succ:  12.0% | Lim:13 Col: 5 TO: 4 | Pos:25.2cm Ori:51.2deg | 4363s
+[Stage 3 | Steps  80885/125000 | Ep  400] AvgR:  -7.79 | Succ:  12.0% | Lim:11 Col: 4 TO: 7 | Pos:22.6cm Ori:36.1deg | 4598s
+[Stage 3 | Steps  86829/125000 | Ep  425] AvgR:  -7.94 | Succ:  12.0% | Lim:12 Col: 1 TO: 9 | Pos:24.4cm Ori:38.2deg | 4930s
+[Stage 3 | Steps  93425/125000 | Ep  450] AvgR:  -1.93 | Succ:  16.0% | Lim: 7 Col: 0 TO:14 | Pos:17.7cm Ori:30.9deg | 5283s
+[Stage 3 | Steps  98140/125000 | Ep  475] AvgR:  -4.93 | Succ:  20.0% | Lim: 9 Col: 3 TO: 8 | Pos:18.0cm Ori:41.1deg | 5528s
+[Stage 3 | Steps 103637/125000 | Ep  500] AvgR:  -0.59 | Succ:  24.0% | Lim: 7 Col: 1 TO:11 | Pos:13.8cm Ori:28.1deg | 5798s
+[Stage 3 | Steps 110457/125000 | Ep  525] AvgR:  -4.52 | Succ:   8.0% | Lim:10 Col: 0 TO:13 | Pos:13.7cm Ori:31.6deg | 6127s
+[Stage 3 | Steps 115658/125000 | Ep  550] AvgR:  -2.87 | Succ:  20.0% | Lim:11 Col: 0 TO: 9 | Pos:11.6cm Ori:32.9deg | 6384s
+[Stage 3 | Steps 119375/125000 | Ep  575] AvgR:  -3.11 | Succ:  24.0% | Lim:11 Col: 2 TO: 6 | Pos:15.2cm Ori:34.9deg | 6562s
+[Stage 3 | Steps 125051/125000 | Ep  592] AvgR:  -7.71 | Succ:   8.0% | Lim:11 Col: 0 TO:12 | Pos:16.7cm Ori:40.0deg | 6820s
+--- Finished Stage 3 in 6819.8 s | Episodes: 592 | Steps: 125051 | Succ: 14.2% | Saved: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 3\agent1_stage3.mat ---
+
+=== Frozen-Policy Evaluation on 10 Cases (tuningSeed = 3) ===
+Case  1: success                |   3 steps (0.15s) | Wall=0.028s | R=  23.61 | PosErr= 1.45 cm | OriErr= 0.88 deg
+Case  2: timeout                | 400 steps (20.00s) | Wall=1.864s | R= -13.40 | PosErr=23.22 cm | OriErr=97.85 deg
+Case  3: failure (joint limit)  | 117 steps (5.85s) | Wall=0.579s | R= -11.97 | PosErr=17.71 cm | OriErr=17.43 deg
+Case  4: failure (joint limit)  | 116 steps (5.80s) | Wall=0.589s | R= -13.70 | PosErr= 9.62 cm | OriErr=42.66 deg
+Case  5: success                |   4 steps (0.20s) | Wall=0.030s | R=  23.86 | PosErr= 1.81 cm | OriErr= 4.06 deg
+Case  6: failure (joint limit)  | 141 steps (7.05s) | Wall=0.649s | R= -11.84 | PosErr=18.56 cm | OriErr=28.40 deg
+Case  7: failure (joint limit)  | 136 steps (6.80s) | Wall=0.616s | R= -14.15 | PosErr=28.53 cm | OriErr=36.14 deg
+Case  8: failure (joint limit)  | 298 steps (14.90s) | Wall=1.605s | R= -23.05 | PosErr=31.55 cm | OriErr=89.94 deg
+Case  9: failure (joint limit)  |  71 steps (3.55s) | Wall=0.332s | R= -13.83 | PosErr=19.49 cm | OriErr=39.99 deg
+Case 10: failure (joint limit)  |  95 steps (4.75s) | Wall=0.441s | R= -20.04 | PosErr=32.69 cm | OriErr=84.73 deg
+    Case            Outcome            Steps    SimTime_s    WallTime_s    Return     FinalPosErr_cm    FinalOriErr_deg    MeanDq_rad    MaxDq_rad    SumActionDiffSq
+    ____    _______________________    _____    _________    __________    _______    ______________    _______________    __________    _________    _______________
+
+      1     "success"                     3       0.15        0.027994      23.612         1.455            0.87977         0.055042     0.055756         5.3629     
+      2     "timeout"                   400         20          1.8643     -13.396         23.22             97.849         0.034345     0.058467         286.75     
+      3     "failure (joint limit)"     117       5.85         0.57908     -11.969        17.711             17.431         0.042506     0.050744         3.8905     
+      4     "failure (joint limit)"     116        5.8         0.58903     -13.702        9.6211             42.656         0.031672     0.061066         14.855     
+      5     "success"                     4        0.2        0.029647      23.855        1.8137             4.0584         0.058556      0.06158         6.3074     
+      6     "failure (joint limit)"     141       7.05         0.64935     -11.837        18.555             28.396         0.037988     0.058372         9.7658     
+      7     "failure (joint limit)"     136        6.8         0.61628     -14.146        28.532             36.135         0.043096     0.054733         58.461     
+      8     "failure (joint limit)"     298       14.9          1.6051     -23.055        31.547             89.941         0.028765     0.044832         83.903     
+      9     "failure (joint limit)"      71       3.55         0.33198     -13.826        19.489             39.991         0.046434     0.055897         8.1285     
+     10     "failure (joint limit)"      95       4.75         0.44088     -20.038        32.695             84.733          0.04111     0.055616          208.8     
+
+Summary (10 tuning cases): Success=20.0% | LimitFail=70.0% | CollFail=0.0% | Timeout=10.0%
+Mean Return: -7.45 +/- 16.82 | Mean FinalPosErr: 18.46 +/- 11.27 cm | Mean FinalOriErr: 44.21 +/- 35.20 deg
+Mean Smoothness: MeanDq=0.0420 rad | MaxDq=0.0557 rad | SumActionDiffSq=68.62
+End time: 07-Dec-2026 03:15:35

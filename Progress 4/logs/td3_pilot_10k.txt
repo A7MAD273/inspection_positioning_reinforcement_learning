@@ -1,0 +1,16 @@
+=== MCT464 Progress 4: TD3 Curriculum Training (td3_pilot_10k) ===
+Start time: 26-Dec-2026 20:26:45 | CPU cores: 10
+System RAM: 16.85 GB
+TD3 agent: 2x128 ReLU (tanh actor), ActorLR=1.0e-04, CriticLR=3.0e-04, Tau=2.0e-03, PolicyFreq=2, TargetFreq=2
+Buffer=50000, MB=256, LF=2, MaxMB=1, ResetBuf=0, TargetNoise=(0.20 clip 0.50), TotalBudget=10000
+
+--- Starting Stage 1: 10000 steps | seed=1 | travel=[0.04, 0.08]m | turn<=8 deg | tol=(4 cm, 18 deg) | expStd=0.30->0.10 ---
+[Stage 1 | Steps   2700/ 10000 | Ep   20] AvgR: -31.41 | Succ:  15.0% | Lim:12 Col: 5 TO: 0 | Pos:40.0cm Ori:80.8deg | 101s
+[Stage 1 | Steps   4311/ 10000 | Ep   40] AvgR: -22.04 | Succ:  30.0% | Lim:10 Col: 4 TO: 0 | Pos:35.2cm Ori:76.2deg | 126s
+[Stage 1 | Steps   6341/ 10000 | Ep   60] AvgR: -24.33 | Succ:  25.0% | Lim: 9 Col: 6 TO: 0 | Pos:33.8cm Ori:72.8deg | 205s
+[Stage 1 | Steps   7930/ 10000 | Ep   80] AvgR: -29.50 | Succ:  15.0% | Lim:11 Col: 6 TO: 0 | Pos:36.2cm Ori:76.8deg | 293s
+[Stage 1 | Steps  10030/ 10000 | Ep   96] AvgR: -27.36 | Succ:  20.0% | Lim:15 Col: 0 TO: 1 | Pos:36.6cm Ori:82.2deg | 410s
+--- Finished Stage 1 in 409.4 s (24.5 steps/s) | Episodes: 96 | Steps: 10030 | Succ: 20.8% | Saved: C:\Users\Paula Hany\Desktop\Reinforc. Learning\Project\Progress 4\checkpoints\td3_pilot_10k_stage1.mat ---
+
+Total training wall time: 409.4 s (6.8 min)
+End time: 26-Dec-2026 20:33:53
